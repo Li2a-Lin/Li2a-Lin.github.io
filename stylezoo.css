@@ -1,0 +1,114 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9f0df;
+    margin: 0;
+    padding: 30px;
+    color: #34452e;
+}
+
+h1 {
+    text-align: center;
+    font-size: 45px;
+    color: #315b36;
+}
+
+h2 {
+    color: #527b46;
+}
+
+body>p {
+    text-align: center;
+    font-size: 18px;
+}
+
+.Elephant,
+.Gorilla,
+.Lion,
+.Monkey,
+.Tiger {
+    background-color: #ffffff;
+    width: 250px;
+    padding: 15px;
+    margin: 50px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+img {
+    width: 220px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.Elephant {
+    margin-left: 10%;
+}
+
+.Gorilla {
+    margin-left: 60%;
+}
+
+.Lion {
+    margin-left: 20%;
+}
+
+.Monkey {
+    margin-left: 65%;
+}
+
+.Tiger {
+    margin-left: 35%;
+}
+
+button {
+    background-color: #527b46;
+    color: white;
+    border: none;
+    padding: 5px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #315b36;
+    transform: scale(1.05);
+}
+
+#info {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+}
+
+#safariMan {
+    position: absolute;
+    left: 100px;
+    top: 100px;
+    width: 60px;
+    height: 140px;
+}
+
+.moveSafari {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 250px;
+    box-sizing: border-box;
+    background-color: #fff8e1;
+    border: 2px solid #527b46;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin: 0;
+    font-weight: bold;
+    color: #34452e;
+}
+
+#recordingStatus {
+    font-weight: bold;
+    color: #527b46;
+    margin-top: 10px;
+}
